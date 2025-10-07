@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "M0lF5kjJ+Is=",
+  "success": true,
+  "projectFilePath": "D:\\Projetos\\FutureCode\\future-tracking\\future-tracking-api\\future-tracking-api\\future-tracking-api.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\ricar\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.8\\microsoft.aspnetcore.openapi.9.0.8.nupkg.sha512",
+    "C:\\Users\\ricar\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}
